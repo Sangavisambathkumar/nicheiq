@@ -1,0 +1,13 @@
+niche,emoji,keyword,avg_interest,max_interest,min_interest,trend_change,trend_direction,engagement_score_normalized,engagement_level,avg_monthly_views,audience_size_normalized,audience_size_label,total_keywords,avg_monthly_searches,avg_opportunity,best_keyword,best_score,easy_keywords,niche_score,score_badge
+Technology & AI,💻,artificial intelligence,55.9,100,23,22.65,📈 Growing,100.0,🔥 Very High,4400541,100.0,🔥 Massive,5,13500.0,67.6,chatgpt for parents,80,2,79.3,⭐ Strong
+Health & Wellness,🏥,wellness,69.2,100,47,13.66,📈 Growing,33.02,🟢 Medium,77552,77.29,⭐ Large,5,15100.0,63.2,natural remedies for beginners,80,2,64.4,🟢 Solid
+Finance & Money,💰,personal finance,58.4,100,22,16.63,📈 Growing,9.76,🔴 Very Low,44496,74.16,🟢 Medium,5,43020.0,48.0,save money as a student,70,1,52.7,🟡 Risky
+Food & Cooking,🍕,cooking,65.3,100,48,7.76,📈 Growing,18.01,🟡 Low,43678,74.06,🟢 Medium,5,24200.0,57.8,easy recipes for busy parents,70,1,58.6,🟢 Solid
+Travel & Lifestyle,✈️,travel,68.9,100,44,17.1,📈 Growing,2.84,🔴 Very Low,57965,75.65,⭐ Large,5,32000.0,46.4,travel tips for beginners,68,0,54.3,🟡 Risky
+Education & Learning,📚,online learning,52.0,100,16,20.31,📈 Growing,20.51,🟢 Medium,25229,70.97,🟢 Medium,5,19400.0,58.2,homeschooling guide beginners,73,2,54.8,🟡 Risky
+Business & Entrepreneurship,🏢,entrepreneurship,62.5,100,32,15.76,📈 Growing,36.43,🟢 Medium,56095,75.47,⭐ Large,5,49800.0,48.2,entrepreneur tips for beginners,75,0,58.2,🟢 Solid
+Parenting & Family,👨‍👩‍👧,parenting,62.2,100,35,17.09,📈 Growing,2.43,🔴 Very Low,71674,76.85,⭐ Large,5,20780.0,59.2,stay at home parent tips,80,2,56.7,🟢 Solid
+Fashion & Beauty,👗,fashion,53.6,100,34,14.62,📈 Growing,1.34,🔴 Very Low,79602,77.44,⭐ Large,5,22240.0,56.8,style tips for busy moms,80,1,53.9,🟡 Risky
+Fitness & Sports,🏋️,fitness,63.7,100,50,16.81,📈 Growing,2.84,🔴 Very Low,126871,80.06,⭐ Large,5,37620.0,51.2,fitness tips for busy parents,80,1,55.7,🟢 Solid
+Mental Health & Self Care,🧠,mental health,53.8,100,28,14.09,📈 Growing,21.74,🟢 Medium,104207,78.95,⭐ Large,5,26800.0,48.8,mental health tips for students,70,1,55.0,🟢 Solid
+Environment & Sustainability,🌱,sustainability,59.8,100,23,17.97,📈 Growing,7.35,🔴 Very Low,25930,71.13,🟢 Medium,5,14640.0,64.8,environment tips for families,80,2,56.8,🟢 Solid

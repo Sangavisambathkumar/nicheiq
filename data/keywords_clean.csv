@@ -1,0 +1,61 @@
+niche,keyword,monthly_searches,seo_difficulty,audience,opportunity_score,difficulty_label
+Technology & AI,chatgpt for parents,5400,28,Parents & Families,80,🟢 Easy
+Health & Wellness,natural remedies for beginners,14000,38,Parents & Families,80,🟡 Medium
+Health & Wellness,wellness tips for busy moms,6600,25,Parents & Families,80,🟢 Easy
+Parenting & Family,stay at home parent tips,9900,28,Parents & Families,80,🟢 Easy
+Fashion & Beauty,style tips for busy moms,7200,25,Parents & Families,80,🟢 Easy
+Fitness & Sports,fitness tips for busy parents,8100,28,Parents & Families,80,🟢 Easy
+Environment & Sustainability,environment tips for families,7200,25,Parents & Families,80,🟢 Easy
+Environment & Sustainability,green living for beginners,11000,32,General,75,🟢 Easy
+Business & Entrepreneurship,entrepreneur tips for beginners,14000,40,General,75,🟡 Medium
+Education & Learning,homeschooling guide beginners,15000,38,Parents & Families,73,🟡 Medium
+Health & Wellness,health tips for seniors,9900,33,Senior Citizens,70,🟢 Easy
+Technology & AI,technology for seniors,8100,32,Senior Citizens,70,🟢 Easy
+Parenting & Family,teen parenting advice,12000,35,Parents & Families,70,🟡 Medium
+Education & Learning,ai tools for teachers,9000,30,Teachers & Educators,70,🟢 Easy
+Finance & Money,save money as a student,12000,35,Students & Learners,70,🟡 Medium
+Technology & AI,ai tools for small business,12000,42,Small Business Owners,70,🟡 Medium
+Finance & Money,family budget tips,8100,30,Parents & Families,70,🟢 Easy
+Food & Cooking,easy recipes for busy parents,11000,32,Parents & Families,70,🟢 Easy
+Mental Health & Self Care,mental health tips for students,12000,33,Students & Learners,70,🟢 Easy
+Travel & Lifestyle,travel tips for beginners,19000,42,General,68,🟡 Medium
+Education & Learning,learning strategies adults,11000,33,General,65,🟢 Easy
+Technology & AI,ai explained simply,9000,35,General,65,🟡 Medium
+Food & Cooking,healthy meals for families,15000,38,Parents & Families,63,🟡 Medium
+Food & Cooking,budget cooking tips,22000,44,Students & Learners,63,🟡 Medium
+Fitness & Sports,exercise for seniors,18000,40,Senior Citizens,63,🟡 Medium
+Environment & Sustainability,sustainable travel tips,15000,38,Freelancers & Creators,63,🟡 Medium
+Parenting & Family,family activities on a budget,15000,33,Parents & Families,63,🟢 Easy
+Fashion & Beauty,budget fashion ideas,18000,42,Students & Learners,63,🟡 Medium
+Fashion & Beauty,affordable beauty tips,15000,38,General,58,🟡 Medium
+Environment & Sustainability,zero waste lifestyle tips,18000,42,General,58,🟡 Medium
+Business & Entrepreneurship,freelancing for beginners,33000,50,Freelancers & Creators,58,🟡 Medium
+Business & Entrepreneurship,ecommerce tips for beginners,18000,45,Small Business Owners,58,🟡 Medium
+Food & Cooking,plant based diet for beginners,33000,50,General,53,🟡 Medium
+Technology & AI,ai for beginners,33000,48,General,53,🟡 Medium
+Fitness & Sports,running tips for beginners,33000,52,General,53,🟡 Medium
+Mental Health & Self Care,mindfulness for beginners,33000,50,General,53,🟡 Medium
+Environment & Sustainability,eco friendly home ideas,22000,45,Parents & Families,48,🟡 Medium
+Travel & Lifestyle,family travel tips,27000,48,Parents & Families,48,🟡 Medium
+Travel & Lifestyle,solo travel tips,35000,55,Freelancers & Creators,48,🔴 Hard
+Education & Learning,online learning tips,22000,45,Students & Learners,48,🟡 Medium
+Mental Health & Self Care,work life balance tips,27000,48,Freelancers & Creators,48,🟡 Medium
+Parenting & Family,parenting tips for new parents,27000,48,Parents & Families,48,🟡 Medium
+Health & Wellness,sleep health guide,18000,45,General,43,🟡 Medium
+Health & Wellness,mental wellness tips,27000,55,General,43,🔴 Hard
+Mental Health & Self Care,self care routine ideas,22000,45,General,43,🟡 Medium
+Fashion & Beauty,sustainable fashion tips,22000,48,General,43,🟡 Medium
+Travel & Lifestyle,cheap travel destinations,31000,52,General,43,🟡 Medium
+Fashion & Beauty,skincare routine for beginners,49000,58,General,40,🔴 Hard
+Finance & Money,budgeting for beginners,45000,58,General,40,🔴 Hard
+Food & Cooking,meal prep for beginners,40000,52,General,40,🟡 Medium
+Finance & Money,investing for beginners,90000,72,Students & Learners,35,🔴 Hard
+Education & Learning,study tips for students,40000,55,Students & Learners,35,🔴 Hard
+Parenting & Family,kids activities at home,40000,50,Parents & Families,35,🟡 Medium
+Fitness & Sports,yoga for beginners,74000,65,General,30,🔴 Hard
+Fitness & Sports,home workout for beginners,55000,62,General,30,🔴 Hard
+Mental Health & Self Care,anxiety management tips,40000,55,General,30,🔴 Hard
+Travel & Lifestyle,budget travel guide,48000,60,Students & Learners,25,🔴 Hard
+Finance & Money,side hustle ideas,60000,65,Freelancers & Creators,25,🔴 Hard
+Business & Entrepreneurship,how to start a business,110000,75,Small Business Owners,25,🔴 Hard
+Business & Entrepreneurship,small business ideas,74000,68,Small Business Owners,25,🔴 Hard

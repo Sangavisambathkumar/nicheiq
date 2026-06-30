@@ -1,0 +1,13 @@
+niche,total_posts,total_points,total_comments,avg_points,avg_comments,engagement_score,engagement_score_normalized,engagement_level
+Technology & AI,60,34305,18898,571.8,315.0,469.1,100.0,🔥 Very High
+Health & Wellness,60,10553,7412,175.9,123.5,154.9,33.02,🟢 Medium
+Finance & Money,60,3391,1788,56.5,29.8,45.8,9.76,🔴 Very Low
+Food & Cooking,60,4432,6025,73.9,100.4,84.5,18.01,🟡 Low
+Travel & Lifestyle,60,931,594,15.5,9.9,13.3,2.84,🔴 Very Low
+Education & Learning,60,5271,6533,87.8,108.9,96.2,20.51,🟢 Medium
+Business & Entrepreneurship,60,12984,6161,216.4,102.7,170.9,36.43,🟢 Medium
+Parenting & Family,60,694,665,11.6,11.1,11.4,2.43,🔴 Very Low
+Fashion & Beauty,55,398,271,7.2,4.9,6.3,1.34,🔴 Very Low
+Fitness & Sports,45,688,461,15.3,10.2,13.3,2.84,🔴 Very Low
+Mental Health & Self Care,60,6974,4837,116.2,80.6,102.0,21.74,🟢 Medium
+Environment & Sustainability,60,2414,1555,40.2,25.9,34.5,7.35,🔴 Very Low
